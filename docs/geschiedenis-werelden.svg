@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 520' width='760' height='520' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif' role='img' aria-label='Mijlpalen staan volledig op Bitcoin, gewone acties alleen als root'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#8a8a80'/></marker></defs>
+<rect width='760' height='520' fill='#ffffff'/>
+<text x='24' y='30' font-size='15' font-weight='600' fill='#1f1f1c' text-anchor='start'>Mijlpalen staan volledig op Bitcoin, gewone acties alleen als root</text>
+<text x='24' y='50' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='start'>Voorstel: één identiteit met geschiedenis in meerdere werelden</text>
+<rect x='24' y='72' width='712' height='184' rx='8' fill='none' stroke='#8a8a80' stroke-dasharray='4 4'/>
+<text x='40' y='96' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='start'>Off-chain · worklog en ontvangstbewijzen, niet op Bitcoin</text>
+<rect x='40' y='112' width='200' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='140.0' y='136' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Acties in wereld A</text>
+<text x='140.0' y='152' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>bladeren met audit path</text>
+<rect x='40' y='184' width='200' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='140.0' y='208' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Acties in wereld B</text>
+<text x='140.0' y='224' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>bladeren met audit path</text>
+<rect x='288' y='112' width='170' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='373.0' y='136' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Wereldroot A</text>
+<text x='373.0' y='152' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>eigen prev_root</text>
+<rect x='288' y='184' width='170' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='373.0' y='208' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Wereldroot B</text>
+<text x='373.0' y='224' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>eigen prev_root</text>
+<rect x='506' y='148' width='214' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='613.0' y='172' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Gecombineerde root</text>
+<text x='613.0' y='188' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>Merkle-root over wereldroots</text>
+<path d='M240 140H288' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M240 212H288' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M458 140H482V166H506' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M458 212H482V186H506' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M613 204V268H518V320' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M162 348H179' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M301 348H318' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M440 348H457' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M579 348H596' fill='none' stroke='#8a8a80' stroke-width='1.25' marker-end='url(#a)'/>
+<path d='M380 392V408' fill='none' stroke='#8a8a80' stroke-width='1.25'/>
+<path d='M380 448V456' fill='none' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='605' y='236' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='end'>alleen de root gaat mee</text>
+<rect x='24' y='280' width='712' height='112' rx='8' fill='none' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='40' y='304' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='start'>On-chain · inscriptions op de identiteitssat, in volgorde</text>
+<rect x='40' y='320' width='122' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='101.0' y='344' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Genesis</text>
+<text x='101.0' y='360' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>AVATAR</text>
+<rect x='179' y='320' width='122' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='240.0' y='344' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Toetreding A</text>
+<text x='240.0' y='360' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>JOIN</text>
+<rect x='318' y='320' width='122' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='379.0' y='344' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Toetreding B</text>
+<text x='379.0' y='360' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>JOIN</text>
+<rect x='457' y='320' width='122' height='56' rx='8' fill='#2f6fd6' fill-opacity='0.12' stroke='#2f6fd6' stroke-width='2'/>
+<text x='518.0' y='344' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Checkpoint 1</text>
+<text x='518.0' y='360' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>root, prev_root</text>
+<rect x='596' y='320' width='122' height='56' rx='8' fill='#ffffff' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='657.0' y='344' font-size='13' font-weight='600' fill='#1f1f1c' text-anchor='middle'>Checkpoint 2</text>
+<text x='657.0' y='360' font-size='11.5' font-weight='400' fill='#5f5f58' text-anchor='middle'>root, prev_root</text>
+<rect x='24' y='408' width='712' height='40' rx='8' fill='#ececea' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='380' y='432' font-size='13' font-weight='400' fill='#1f1f1c' text-anchor='middle'>Ordinals · nummert de sat en koppelt elke inscription eraan</text>
+<rect x='24' y='456' width='712' height='40' rx='8' fill='#ececea' stroke='#8a8a80' stroke-width='1.25'/>
+<text x='380' y='480' font-size='13' font-weight='400' fill='#1f1f1c' text-anchor='middle'>Bitcoin · bewaart de bytes in de witness, beschermd door proof-of-work</text>
+</svg>
